@@ -5,6 +5,7 @@
     - !<own> 00000000-0000-0065-0000-000000000064
     - !<own> 0005641c-028d-459a-0000-000000014b4d
     - !<own> f5d74682-203a-4970-81ea-9fa7b88c96bb
+    - !<own> a7f8fcc1-1280-4cff-99c7-32973c916f45
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -448,6 +449,21 @@
     []
   Components:
     []
+- !<SceneObject/1f0f4536-effd-4dae-a24d-d67edc463fa7>
+  PrefabRemaps:
+    []
+  Name: StatusUI
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -9.000000, y: -24.000000, z: -82.000000}
+    Rotation: {x: -20.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 92d9a11a-feb8-4e12-8da3-8269f3f080d5
 - !<RenderMeshVisual/1f969daa-5809-4500-b314-98d91ccba131>
   PrefabRemaps:
     []
@@ -1432,6 +1448,24 @@
     - !<own> 8cb3dd13-6ebf-41e6-9a23-94a69dd96f87
   Components:
     []
+- !<ScriptComponent/92d9a11a-feb8-4e12-8da3-8269f3f080d5>
+  PrefabRemaps:
+    []
+  Name: StoveHaloStatusUI
+  Enabled: true
+  ScriptAsset: !<reference> bf1ca267-684a-4d15-83a3-90b029bf18fa
+  ScriptInputsDefault:
+    textSize: true
+    textColor: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      textSize: !<float> 90.000000
+      textColor: !<Vec4> {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/9468c53c-f76f-49b7-8a49-b5ec6af1c5a3>
   PrefabRemaps:
     []
@@ -1448,6 +1482,58 @@
     - !<own> e9454e66-5d09-4a8a-bcd7-dea762326a48
   Components:
     []
+- !<ScriptComponent/9499c8f4-8ffb-4204-a729-639f0e52f821>
+  PrefabRemaps:
+    []
+  Name: StoveHaloMain
+  Enabled: true
+  ScriptAsset: !<reference> dced38aa-8507-4896-8ed2-38fc2fac721d
+  ScriptInputsDefault:
+    stirIntervalSec: true
+    burnGraceSec: true
+    slowBlinkSec: true
+    fastBlinkSec: true
+    panDiameterCm: true
+    ringAboveFoodCm: true
+    calmColor: true
+    alertColor: true
+    chimeVolume: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      stoveRoot: !<reference.SceneObject> ee3ca71c-a959-4155-8e2c-7d6c0a33cdde
+      controls: !<MappingBased.AssignableType_1> ae2288e6-5826-48ab-84c9-1c7fdc4f538b
+      status: !<MappingBased.AssignableType_2> 92d9a11a-feb8-4e12-8da3-8269f3f080d5
+      baseMaterial: !<reference.Material> 447e1153-6249-488d-b6ee-2db7072fa591
+      chime: !<reference.AudioTrackAsset> 64b2191d-3fc3-4343-814b-3220a311ee83
+      stirIntervalSec: !<float> 30.000000
+      burnGraceSec: !<float> 10.000000
+      slowBlinkSec: 0.600000
+      fastBlinkSec: 0.160000
+      panDiameterCm: !<float> 28.000000
+      ringAboveFoodCm: !<float> 2.000000
+      calmColor: !<Vec4> {x: 0.250000, y: 1.000000, z: 0.450000, w: 1.000000}
+      alertColor: !<Vec4> {x: 1.000000, y: 0.200000, z: 0.150000, w: 1.000000}
+      chimeVolume: 0.900000
+  ScriptTypes:
+    "":
+      {}
+- !<SceneObject/97af0e04-db93-40f9-9f20-5049dd372d7b>
+  PrefabRemaps:
+    []
+  Name: ControlsUI
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 17.000000, y: -30.000000, z: -74.000000}
+    Rotation: {x: -20.000000, y: -10.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> ae2288e6-5826-48ab-84c9-1c7fdc4f538b
 - !<SceneObject/988c408a-99dc-47e6-b7c4-efbf4bf8dc3c>
   PrefabRemaps:
     []
@@ -1618,6 +1704,23 @@
     - !<own> 77a79970-63f4-4c7c-984a-539d2ef0c92a
   Components:
     []
+- !<SceneObject/a7f8fcc1-1280-4cff-99c7-32973c916f45>
+  PrefabRemaps:
+    []
+  Name: StoveHalo
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ee3ca71c-a959-4155-8e2c-7d6c0a33cdde
+    - !<own> 1f0f4536-effd-4dae-a24d-d67edc463fa7
+    - !<own> 97af0e04-db93-40f9-9f20-5049dd372d7b
+  Components:
+    - !<own> 9499c8f4-8ffb-4204-a729-639f0e52f821
 - !<SceneObject/a8039e90-20cf-45e3-9ea8-61f0eaf5d6d0>
   PrefabRemaps:
     []
@@ -1663,6 +1766,30 @@
     - !<own> f6687ab7-52ac-408d-a892-8a9559125450
   Components:
     []
+- !<ScriptComponent/ae2288e6-5826-48ab-84c9-1c7fdc4f538b>
+  PrefabRemaps:
+    []
+  Name: StoveHaloControlsUI
+  Enabled: true
+  ScriptAsset: !<reference> 98bca1cc-20de-48eb-89bb-18acf0f6cba2
+  ScriptInputsDefault:
+    bigButtonSize: true
+    bigTextSize: true
+    resetButtonSize: true
+    gapCm: true
+    startLabel: true
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      bigButtonSize: !<Vec2> {x: 12.000000, y: 6.000000}
+      bigTextSize: !<float> 64.000000
+      resetButtonSize: !<Vec2> {x: 7.000000, y: 3.000000}
+      gapCm: 1.500000
+      startLabel: Start
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/b22d97e6-4c06-4135-af29-d26adb2b9d86>
   PrefabRemaps:
     []
@@ -2254,6 +2381,21 @@
     Fingers_length: 0.000000
     Thumb_inflate: 0.000000
     Thumb_length: 0.000000
+- !<SceneObject/ee3ca71c-a959-4155-8e2c-7d6c0a33cdde>
+  PrefabRemaps:
+    []
+  Name: StoveStandIn (virtual stove + pan)
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: -9.000000, y: -42.000000, z: -82.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    []
 - !<SceneObject/f0394c5d-4c44-4c65-a77c-e1c7e05ca905>
   PrefabRemaps:
     []

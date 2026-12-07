@@ -56,7 +56,6 @@ export class StoveHaloControlsUI extends BaseScriptComponent {
     this.mainContent = addContentToElement(mainObj, {
       text: this.pendingLabel ?? this.startLabel,
       textSize: this.bigTextSize,
-      textAlignment: TextAlignment.Center
     })
     mainBtn.onTriggerUp.add(() => this.onMainPressed.invoke())
 
@@ -69,7 +68,6 @@ export class StoveHaloControlsUI extends BaseScriptComponent {
     addContentToElement(this.resetObj, {
       text: "Reset",
       textSize: 36,
-      textAlignment: TextAlignment.Center
     })
     resetBtn.onTriggerUp.add(() => this.onResetPressed.invoke())
     this.resetObj.enabled = false

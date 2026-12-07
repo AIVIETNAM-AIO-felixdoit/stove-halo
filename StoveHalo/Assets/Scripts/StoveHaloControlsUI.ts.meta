@@ -25,11 +25,15 @@
   VersionPrerelease: ""
   UpdateOrder: 0
   RunInEditor: false
-  ComponentUid: 00000000-0000-0000-0000-000000000000
+  ComponentUid: 54d1accc-caca-4371-8835-e18a6a88521b
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
-    {}
+    bigButtonSize: false
+    bigTextSize: false
+    gapCm: false
+    resetButtonSize: false
+    startLabel: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -39,10 +43,21 @@
   Attachments:
     []
   DefaultScriptInputs:
-    -
-      {}
+    - bigButtonSize: !<Vec2> {x: 12.000000, y: 6.000000}
+      bigTextSize: !<float> 64.000000
+      resetButtonSize: !<Vec2> {x: 7.000000, y: 3.000000}
+      gapCm: 1.500000
+      startLabel: Start
   ScriptTypes:
     -
       {}
   InputLines:
-    []
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">StoveHaloControlsUI – big Start/Stirred button + Reset</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input vec2 bigButtonSize = {12,6} {"hint":"Big button width x height (cm)"}'
+    - '// @input float bigTextSize = 64 {"hint":"Big button label text size", "widget":"slider", "min":20, "max":120, "step":1}'
+    - '// @input vec2 resetButtonSize = {7,3} {"hint":"Reset button width x height (cm)"}'
+    - '// @input float gapCm = 1.5 {"hint":"Vertical gap between the big button and Reset (cm)", "widget":"slider", "min":0, "max":10, "step":0.5}'
+    - '// @input string startLabel = "Start" {"hint":"Label shown before cooking starts"}'
+    - '// @ui {"widget":"group_end"}'

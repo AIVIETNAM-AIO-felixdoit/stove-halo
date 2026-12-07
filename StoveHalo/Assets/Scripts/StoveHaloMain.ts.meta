@@ -1,0 +1,93 @@
+- !<AssetImportMetadata/15ffcd09-0eec-4405-84ef-11dab40a2789>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> dced38aa-8507-4896-8ed2-38fc2fac721d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> dced38aa-8507-4896-8ed2-38fc2fac721d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5aed0d4c-2d99-41ce-bead-2780a165f996
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5aed0d4c-2d99-41ce-bead-2780a165f996>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 3a363716-5149-47b8-8a01-47bed81e5768
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    alertColor: false
+    baseMaterial: false
+    burnGraceSec: false
+    calmColor: false
+    chime: false
+    chimeVolume: false
+    controls: false
+    fastBlinkSec: false
+    panDiameterCm: false
+    ringAboveFoodCm: false
+    slowBlinkSec: false
+    status: false
+    stirIntervalSec: false
+    stoveRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - stoveRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      controls: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      status: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      baseMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      chime: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      stirIntervalSec: !<float> 30.000000
+      burnGraceSec: !<float> 10.000000
+      slowBlinkSec: 0.600000
+      fastBlinkSec: 0.160000
+      panDiameterCm: !<float> 28.000000
+      ringAboveFoodCm: !<float> 2.000000
+      calmColor: !<Vec4> {x: 0.250000, y: 1.000000, z: 0.450000, w: 1.000000}
+      alertColor: !<Vec4> {x: 1.000000, y: 0.200000, z: 0.150000, w: 1.000000}
+      chimeVolume: 0.900000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">StoveHaloMain – stove stand-in + stir timer</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"References"}'
+    - '// @input SceneObject stoveRoot {"hint":"Authored stand-in root; its origin is the stovetop center"}'
+    - '// @input AssignableType_1 controls {"hint":"Big Start/Stirred + Reset button module"}'
+    - '// @input AssignableType_2 status {"hint":"Status text module above the ring"}'
+    - '// @input Asset.Material baseMaterial {"hint":"Unlit material, cloned for every stand-in part"}'
+    - '// @input Asset.AudioTrackAsset chime {"hint":"Short chime played when the ring turns red"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float stirIntervalSec = 30 {"hint":"Seconds between stirs (brief default 30 s; lower it for a quick demo)", "widget":"slider", "min":3, "max":120, "step":1}'
+    - "// @input float burnGraceSec = 10 {\"hint\":\"Extra seconds after 'Stir now!' before it counts as burning\", \"widget\":\"slider\", \"min\":2, \"max\":60, \"step\":1}"
+    - "// @input float slowBlinkSec = 0.6 {\"hint\":\"Blink period while 'Stir now!' (s)\", \"widget\":\"slider\", \"min\":0.1, \"max\":2, \"step\":0.05}"
+    - "// @input float fastBlinkSec = 0.16 {\"hint\":\"Blink period while 'Burning!' (s)\", \"widget\":\"slider\", \"min\":0.05, \"max\":1, \"step\":0.05}"
+    - '// @input float panDiameterCm = 28 {"hint":"Pan diameter (cm)", "widget":"slider", "min":18, "max":40, "step":1}'
+    - '// @input float ringAboveFoodCm = 2 {"hint":"Ring height above the food (cm)", "widget":"slider", "min":0, "max":8, "step":0.5}'
+    - '// @input vec4 calmColor = "{0.25, 1.0, 0.45, 1}" {"hint":"Calm ring color (dim green)", "widget":"color"}'
+    - '// @input vec4 alertColor = "{1.0, 0.2, 0.15, 1}" {"hint":"Stir-now ring color (red)", "widget":"color"}'
+    - '// @input float chimeVolume = 0.9 {"hint":"Chime volume", "widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @ui {"widget":"group_end"}'

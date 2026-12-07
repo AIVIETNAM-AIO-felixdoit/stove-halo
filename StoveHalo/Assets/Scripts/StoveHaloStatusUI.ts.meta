@@ -25,11 +25,12 @@
   VersionPrerelease: ""
   UpdateOrder: 0
   RunInEditor: false
-  ComponentUid: 00000000-0000-0000-0000-000000000000
+  ComponentUid: 398cf535-689d-4c62-b61b-1e65eb960e0f
   ExportUid: 00000000-0000-0000-0000-000000000000
   PackagePolicy: CanBeUnpacked
   ScriptInputsHidden:
-    {}
+    textColor: false
+    textSize: false
   ScriptTypesHidden:
     {}
   ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
@@ -39,10 +40,15 @@
   Attachments:
     []
   DefaultScriptInputs:
-    -
-      {}
+    - textSize: !<float> 90.000000
+      textColor: !<Vec4> {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
   ScriptTypes:
     -
       {}
   InputLines:
-    []
+    - '// @ui {"widget":"label", "label":"<span style=\"color: #60A5FA;\">StoveHaloStatusUI – status text above the ring</span>"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Settings"}'
+    - '// @input float textSize = 90 {"hint":"Text size of the status line", "widget":"slider", "min":20, "max":200, "step":1}'
+    - '// @input vec4 textColor = "{1, 1, 1, 1}" {"hint":"Default (light) text color - keep light, the display is additive", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'
