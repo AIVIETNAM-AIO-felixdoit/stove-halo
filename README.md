@@ -10,7 +10,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-Interaction%20Kit%20%2B%20UI%20Kit-3178C6?logo=typescript&logoColor=white)
 [![Devpost](https://img.shields.io/badge/Devpost-Learn%20AR%20with%20SPECS-003E54?logo=devpost&logoColor=white)](https://learn-specs.devpost.com)
 
-- 🎬 **[Demo video](VIDEO_LINK)**: the Lens running in the Lens Studio preview, under 3 minutes
+- 🎬 **[Demo video](https://youtu.be/JiItR4bxaug)**: the Lens running in the Lens Studio preview, under 3 minutes
 - 📝 **[Design brief](devpost/design-brief.md)**: the plan written with the Devpost Learn `plan-lens` skill
 - 🏆 Built during **[Learn AR with SPECS, Round 2](https://learn-specs.devpost.com)** (Devpost, December 2026). New project, started during the submission period.
 
