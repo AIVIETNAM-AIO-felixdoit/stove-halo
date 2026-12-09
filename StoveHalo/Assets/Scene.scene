@@ -6,6 +6,7 @@
     - !<own> 0005641c-028d-459a-0000-000000014b4d
     - !<own> f5d74682-203a-4970-81ea-9fa7b88c96bb
     - !<own> a7f8fcc1-1280-4cff-99c7-32973c916f45
+    - !<own> 639192e7-b0e8-4243-b954-d3c5b6920eac
   layers: !<Layers/267ee9a7-aff2-4f9d-9a49-f71214747d03>
     userLayers:
       - id: 1
@@ -696,6 +697,22 @@
     - !<own> e42bbb9f-e951-4432-be2e-3cc712b1fc33
   Components:
     []
+- !<ScriptComponent/34d7b8ab-549e-4278-a196-f72209001159>
+  PrefabRemaps:
+    []
+  Name: AgentInteractScript
+  Enabled: true
+  ScriptAsset: !<reference> 29091811-e792-46be-bfa4-28ddec5f11be
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<RenderMeshVisual/35501b69-b651-41e6-9b64-72a252df8105>
   PrefabRemaps:
     []
@@ -990,6 +1007,22 @@
   ScriptTypes:
     "":
       {}
+- !<SceneObject/639192e7-b0e8-4243-b954-d3c5b6920eac>
+  PrefabRemaps:
+    []
+  Name: AiPreviewAgent Handler
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 7ce0ee3d-8810-4d67-99bf-f973c7e93395
+    - !<own> 34d7b8ab-549e-4278-a196-f72209001159
 - !<ScriptComponent/64f27597-c99d-4c59-8a08-05459cc2258d>
   PrefabRemaps:
     []
@@ -1226,6 +1259,22 @@
     - !<own> 3b4f5057-b516-4d3b-9c8d-14c81af2f505
   Components:
     []
+- !<ScriptComponent/7ce0ee3d-8810-4d67-99bf-f973c7e93395>
+  PrefabRemaps:
+    []
+  Name: AgentInspectScript
+  Enabled: true
+  ScriptAsset: !<reference> 0b25079c-f5bf-4c6d-96c4-f43b89dfa213
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}
 - !<SceneObject/7e2075c6-0882-4275-8365-16a03da73298>
   PrefabRemaps:
     []
@@ -1489,7 +1538,6 @@
   Enabled: true
   ScriptAsset: !<reference> dced38aa-8507-4896-8ed2-38fc2fac721d
   ScriptInputsDefault:
-    stirIntervalSec: true
     burnGraceSec: true
     slowBlinkSec: true
     fastBlinkSec: true
@@ -1507,7 +1555,7 @@
       status: !<MappingBased.AssignableType_2> 92d9a11a-feb8-4e12-8da3-8269f3f080d5
       baseMaterial: !<reference.Material> 447e1153-6249-488d-b6ee-2db7072fa591
       chime: !<reference.AudioTrackAsset> 64b2191d-3fc3-4343-814b-3220a311ee83
-      stirIntervalSec: !<float> 30.000000
+      stirIntervalSec: !<float> 5.000000
       burnGraceSec: !<float> 10.000000
       slowBlinkSec: 0.600000
       fastBlinkSec: 0.160000
